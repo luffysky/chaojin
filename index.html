@@ -63,7 +63,7 @@ body{
   position:absolute;
   inset:0;
   display:none;
-  padding:46px 52px;
+  padding:34px 40px;
   background:
     linear-gradient(rgba(154,121,69,.055) 1px,transparent 1px),
     linear-gradient(90deg,rgba(154,121,69,.055) 1px,transparent 1px),
@@ -89,34 +89,34 @@ body{
    ========================================================= */
 .slide{
   grid-template-columns: 1fr 596px;
-  gap:44px;
+  gap:32px;
 }
 
 /* ---------------- 左欄 ---------------- */
 .col-text{
   display:grid;
   grid-template-rows:auto auto 1fr auto;   /* 標題 / 主卡 / 彈性 / 結尾卡 */
-  gap:26px;
+  gap:14px;
   min-height:0;
 }
 
 .eyebrow{
   display:inline-flex;
   align-items:center;
-  gap:9px;
-  padding:9px 18px;
+  gap:8px;
+  padding:6px 14px;
   border:1px solid rgba(194,147,77,.45);
   border-radius:999px;
   background:rgba(255,255,255,.72);
-  font-size:19px;
+  font-size:15px;
   font-weight:600;
   letter-spacing:.14em;
   color:#8a6a3c;
 }
 
 h1{
-  margin:18px 0 10px;
-  font-size:104px;
+  margin:10px 0 6px;
+  font-size:50px;
   font-weight:900;
   line-height:1;
   letter-spacing:.02em;
@@ -134,14 +134,14 @@ h1{
 .main{
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:24px;
+  gap:18px;
   align-items:stretch;
 }
 
 .card{
   display:flex;
   flex-direction:column;
-  padding:26px 28px;
+  padding:16px 18px;
   border:1px solid rgba(194,147,77,.32);
   border-radius:20px;
   background:rgba(255,255,255,.74);
@@ -151,7 +151,7 @@ h1{
 }
 
 .card h2{
-  margin-bottom:16px;
+  margin-bottom:8px;
   font-size:31px;
   font-weight:700;
   letter-spacing:.03em;
@@ -159,18 +159,18 @@ h1{
 
 .steps{
   padding-left:26px;
-  font-size:26px;
+  font-size:50px;
   font-weight:600;
-  line-height:1.72;
+  line-height:1.45;
 }
 .steps li::marker{ color:var(--gold); font-weight:700; }
 
 .mantra{
   margin-top:auto;                 /* 貼到卡片底部，和右卡對齊 */
-  padding:14px 10px;
+  padding:12px 6px;
   border-radius:12px;
   text-align:center;
-  font-size:23px;
+  font-size:32px;
   font-weight:700;
   color:var(--red);
   background:linear-gradient(135deg,rgba(255,237,181,.85),rgba(255,255,255,.7));
@@ -180,9 +180,9 @@ h1{
   display:flex;
   flex:1;
   align-items:center;
-  font-size:29px;
+  font-size:52px;
   font-weight:600;
-  line-height:1.82;
+  line-height:1.5;
   letter-spacing:.06em;
 }
 
@@ -191,8 +191,8 @@ h1{
   display:grid;
   grid-template-columns:1fr auto;
   align-items:center;
-  gap:22px;
-  padding:26px 30px;
+  gap:16px;
+  padding:16px 20px;
   border:1px solid rgba(194,147,77,.32);
   border-radius:20px;
   background:rgba(255,255,255,.74);
@@ -200,16 +200,16 @@ h1{
     inset 0 1px 0 rgba(255,255,255,.95),
     0 14px 30px rgba(84,57,25,.09);
 }
-.after h2{ margin-bottom:10px; font-size:31px; font-weight:700; }
-.after p{ font-size:24px; line-height:1.66; color:#5c4634; }
+.after h2{ margin-bottom:6px; font-size:31px; font-weight:700; }
+.after p{ font-size:44px; line-height:1.4; color:#5c4634; }
 
 .badge{
-  padding:13px 20px;
+  padding:10px 14px;
   border-radius:999px;
   white-space:nowrap;
   background:linear-gradient(135deg,#fff3cd,#f0d79a);
   color:#8d4e40;
-  font-size:23px;
+  font-size:20px;
   font-weight:700;
   box-shadow:0 8px 18px rgba(101,65,25,.15);
 }
